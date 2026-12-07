@@ -1,0 +1,3 @@
+# No third-party dependencies — the agent loop uses only the standard library.
+# For running the tests:
+#   pip install pytest
